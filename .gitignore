@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backend
+/backend/node_modules/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.idea/
+.vscode/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+/pubspec.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
